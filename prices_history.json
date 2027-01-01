@@ -1,14 +1,10 @@
 {
-  "updated_at": "2026-12-31 04:48:47",
+  "updated_at": "2027-01-01 04:58:55",
   "updated_at_tz": "EEST (UTC+3)",
   "tickers": {
     "AAPL": {
       "currency": "USD",
       "history": [
-        {
-          "date": "2025-12-29",
-          "close": 273.2523
-        },
         {
           "date": "2025-12-30",
           "close": 272.5735
@@ -1016,16 +1012,16 @@
         {
           "date": "2026-12-30",
           "close": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "close": NaN
         }
       ]
     },
     "MSFT": {
       "currency": "USD",
       "history": [
-        {
-          "date": "2025-12-29",
-          "close": 485.9908
-        },
         {
           "date": "2025-12-30",
           "close": 486.3699
@@ -2033,16 +2029,16 @@
         {
           "date": "2026-12-30",
           "close": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "close": NaN
         }
       ]
     },
     "GOOGL": {
       "currency": "USD",
       "history": [
-        {
-          "date": "2025-12-29",
-          "close": 313.3394
-        },
         {
           "date": "2025-12-30",
           "close": 313.6292
@@ -3050,16 +3046,16 @@
         {
           "date": "2026-12-30",
           "close": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "close": NaN
         }
       ]
     },
     "AMZN": {
       "currency": "USD",
       "history": [
-        {
-          "date": "2025-12-29",
-          "close": 232.07
-        },
         {
           "date": "2025-12-30",
           "close": 232.53
@@ -4067,16 +4063,16 @@
         {
           "date": "2026-12-30",
           "close": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "close": NaN
         }
       ]
     },
     "NVDA": {
       "currency": "USD",
       "history": [
-        {
-          "date": "2025-12-29",
-          "close": 188.2098
-        },
         {
           "date": "2025-12-30",
           "close": 187.5298
@@ -5084,16 +5080,16 @@
         {
           "date": "2026-12-30",
           "close": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "close": NaN
         }
       ]
     },
     "META": {
       "currency": "USD",
       "history": [
-        {
-          "date": "2025-12-29",
-          "close": 658.1265
-        },
         {
           "date": "2025-12-30",
           "close": 665.3803
@@ -6101,16 +6097,16 @@
         {
           "date": "2026-12-30",
           "close": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "close": NaN
         }
       ]
     },
     "TSLA": {
       "currency": "USD",
       "history": [
-        {
-          "date": "2025-12-29",
-          "close": 459.64
-        },
         {
           "date": "2025-12-30",
           "close": 454.43
@@ -7118,16 +7114,16 @@
         {
           "date": "2026-12-30",
           "close": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "close": NaN
         }
       ]
     },
     "BRK-B": {
       "currency": "USD",
       "history": [
-        {
-          "date": "2025-12-29",
-          "close": 501.05
-        },
         {
           "date": "2025-12-30",
           "close": 503.71
@@ -8135,16 +8131,16 @@
         {
           "date": "2026-12-30",
           "close": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "close": NaN
         }
       ]
     },
     "JPM": {
       "currency": "USD",
       "history": [
-        {
-          "date": "2025-12-29",
-          "close": 320.6552
-        },
         {
           "date": "2025-12-30",
           "close": 320.3283
@@ -9152,16 +9148,16 @@
         {
           "date": "2026-12-30",
           "close": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "close": NaN
         }
       ]
     },
     "V": {
       "currency": "USD",
       "history": [
-        {
-          "date": "2025-12-29",
-          "close": 353.1481
-        },
         {
           "date": "2025-12-30",
           "close": 352.1622
@@ -10169,16 +10165,16 @@
         {
           "date": "2026-12-30",
           "close": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "close": NaN
         }
       ]
     },
     "UNH": {
       "currency": "USD",
       "history": [
-        {
-          "date": "2025-12-29",
-          "close": 326.4024
-        },
         {
           "date": "2025-12-30",
           "close": 329.5976
@@ -11186,16 +11182,16 @@
         {
           "date": "2026-12-30",
           "close": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "close": NaN
         }
       ]
     },
     "XOM": {
       "currency": "USD",
       "history": [
-        {
-          "date": "2025-12-29",
-          "close": 119.7319
-        },
         {
           "date": "2025-12-30",
           "close": 120.1889
@@ -12203,16 +12199,16 @@
         {
           "date": "2026-12-30",
           "close": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "close": NaN
         }
       ]
     },
     "LLY": {
       "currency": "USD",
       "history": [
-        {
-          "date": "2025-12-29",
-          "close": 1076.9325
-        },
         {
           "date": "2025-12-30",
           "close": 1077.9509
@@ -13220,16 +13216,16 @@
         {
           "date": "2026-12-30",
           "close": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "close": NaN
         }
       ]
     },
     "JNJ": {
       "currency": "USD",
       "history": [
-        {
-          "date": "2025-12-29",
-          "close": 206.4624
-        },
         {
           "date": "2025-12-30",
           "close": 205.8159
@@ -14237,16 +14233,16 @@
         {
           "date": "2026-12-30",
           "close": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "close": NaN
         }
       ]
     },
     "MA": {
       "currency": "USD",
       "history": [
-        {
-          "date": "2025-12-29",
-          "close": 576.0433
-        },
         {
           "date": "2025-12-30",
           "close": 575.5649
@@ -15254,16 +15250,16 @@
         {
           "date": "2026-12-30",
           "close": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "close": NaN
         }
       ]
     },
     "AVGO": {
       "currency": "USD",
       "history": [
-        {
-          "date": "2025-12-29",
-          "close": 348.6586
-        },
         {
           "date": "2025-12-30",
           "close": 349.1176
@@ -16271,16 +16267,16 @@
         {
           "date": "2026-12-30",
           "close": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "close": NaN
         }
       ]
     },
     "PG": {
       "currency": "USD",
       "history": [
-        {
-          "date": "2025-12-29",
-          "close": 142.4779
-        },
         {
           "date": "2025-12-30",
           "close": 141.9655
@@ -17288,16 +17284,16 @@
         {
           "date": "2026-12-30",
           "close": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "close": NaN
         }
       ]
     },
     "HD": {
       "currency": "USD",
       "history": [
-        {
-          "date": "2025-12-29",
-          "close": 345.1425
-        },
         {
           "date": "2025-12-30",
           "close": 344.0498
@@ -18305,16 +18301,16 @@
         {
           "date": "2026-12-30",
           "close": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "close": NaN
         }
       ]
     },
     "MRK": {
       "currency": "USD",
       "history": [
-        {
-          "date": "2025-12-29",
-          "close": 105.8361
-        },
         {
           "date": "2025-12-30",
           "close": 105.2802
@@ -19322,16 +19318,16 @@
         {
           "date": "2026-12-30",
           "close": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "close": NaN
         }
       ]
     },
     "COST": {
       "currency": "USD",
       "history": [
-        {
-          "date": "2025-12-29",
-          "close": 865.4003
-        },
         {
           "date": "2025-12-30",
           "close": 863.2165
@@ -20339,16 +20335,16 @@
         {
           "date": "2026-12-30",
           "close": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "close": NaN
         }
       ]
     },
     "ABBV": {
       "currency": "USD",
       "history": [
-        {
-          "date": "2025-12-29",
-          "close": 227.1134
-        },
         {
           "date": "2025-12-30",
           "close": 226.0311
@@ -21356,16 +21352,16 @@
         {
           "date": "2026-12-30",
           "close": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "close": NaN
         }
       ]
     },
     "CVX": {
       "currency": "USD",
       "history": [
-        {
-          "date": "2025-12-29",
-          "close": 149.5273
-        },
         {
           "date": "2025-12-30",
           "close": 150.8345
@@ -22373,16 +22369,16 @@
         {
           "date": "2026-12-30",
           "close": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "close": NaN
         }
       ]
     },
     "KO": {
       "currency": "USD",
       "history": [
-        {
-          "date": "2025-12-29",
-          "close": 69.6809
-        },
         {
           "date": "2025-12-30",
           "close": 69.5915
@@ -23390,16 +23386,16 @@
         {
           "date": "2026-12-30",
           "close": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "close": NaN
         }
       ]
     },
     "PEP": {
       "currency": "USD",
       "history": [
-        {
-          "date": "2025-12-29",
-          "close": 142.9628
-        },
         {
           "date": "2025-12-30",
           "close": 142.8835
@@ -24407,16 +24403,16 @@
         {
           "date": "2026-12-30",
           "close": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "close": NaN
         }
       ]
     },
     "ADBE": {
       "currency": "USD",
       "history": [
-        {
-          "date": "2025-12-29",
-          "close": 353.16
-        },
         {
           "date": "2025-12-30",
           "close": 352.51
@@ -25424,16 +25420,16 @@
         {
           "date": "2026-12-30",
           "close": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "close": NaN
         }
       ]
     },
     "WMT": {
       "currency": "USD",
       "history": [
-        {
-          "date": "2025-12-29",
-          "close": 112.0856
-        },
         {
           "date": "2025-12-30",
           "close": 111.478
@@ -26441,16 +26437,16 @@
         {
           "date": "2026-12-30",
           "close": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "close": NaN
         }
       ]
     },
     "BAC": {
       "currency": "USD",
       "history": [
-        {
-          "date": "2025-12-29",
-          "close": 55.0389
-        },
         {
           "date": "2025-12-30",
           "close": 54.9692
@@ -27458,16 +27454,16 @@
         {
           "date": "2026-12-30",
           "close": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "close": NaN
         }
       ]
     },
     "TMO": {
       "currency": "USD",
       "history": [
-        {
-          "date": "2025-12-29",
-          "close": 584.4922
-        },
         {
           "date": "2025-12-30",
           "close": 582.8738
@@ -28475,16 +28471,16 @@
         {
           "date": "2026-12-30",
           "close": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "close": NaN
         }
       ]
     },
     "MCD": {
       "currency": "USD",
       "history": [
-        {
-          "date": "2025-12-29",
-          "close": 306.816
-        },
         {
           "date": "2025-12-30",
           "close": 306.3188
@@ -29492,16 +29488,16 @@
         {
           "date": "2026-12-30",
           "close": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "close": NaN
         }
       ]
     },
     "CRM": {
       "currency": "USD",
       "history": [
-        {
-          "date": "2025-12-29",
-          "close": 265.5658
-        },
         {
           "date": "2025-12-30",
           "close": 265.2566
@@ -30508,6 +30504,10 @@
         },
         {
           "date": "2026-12-30",
+          "close": NaN
+        },
+        {
+          "date": "2026-12-31",
           "close": NaN
         }
       ]
